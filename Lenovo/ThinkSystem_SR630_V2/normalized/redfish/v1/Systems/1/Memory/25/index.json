@@ -12,10 +12,10 @@
   "AllowedSpeedsMHz": [],
   "ErrorCorrection": null,
   "MemoryLocation": {
-    "Socket": 2,
+    "Socket": 1,
     "MemoryController": 3,
     "Channel": 6,
-    "Slot": 25
+    "Slot": 1
   },
   "Location": {
     "PartLocation": {

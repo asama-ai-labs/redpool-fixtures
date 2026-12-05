@@ -22,10 +22,10 @@
   "RankCount": 1,
   "ErrorCorrection": null,
   "MemoryLocation": {
-    "Socket": 2,
+    "Socket": 1,
     "MemoryController": 0,
     "Channel": 0,
-    "Slot": 19
+    "Slot": 0
   },
   "Location": {
     "PartLocation": {

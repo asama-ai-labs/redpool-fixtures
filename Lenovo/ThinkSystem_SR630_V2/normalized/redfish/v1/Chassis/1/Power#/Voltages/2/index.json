@@ -111,7 +111,7 @@
           "OutputWattage": 1800
         }
       ],
-      "LastPowerOutputWatts": 170,
+      "LastPowerOutputWatts": null,
       "LineInputVoltage": 220,
       "LineInputVoltageType": "ACMidLine",
       "Location": {
@@ -173,7 +173,7 @@
           "OutputWattage": 1800
         }
       ],
-      "LastPowerOutputWatts": 152,
+      "LastPowerOutputWatts": null,
       "LineInputVoltage": 220,
       "LineInputVoltageType": "ACMidLine",
       "Location": {

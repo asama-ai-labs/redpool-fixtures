@@ -30,10 +30,6 @@ redfish_power_supply_input_volts{bayNumber="1",chassisModel="generic",chassisSer
 # TYPE redfish_power_supply_input_watts gauge
 redfish_power_supply_input_watts{bayNumber="0",chassisModel="generic",chassisSerialNumber="DUMMY-SerialNumber-2",firmwareVersion="6.52",manufacturer="ARTE",model="LENOVO-SP57B07048",name="PSU1",powerSupplyType="AC",serialNumber="DUMMY-SerialNumber-4"} 189
 redfish_power_supply_input_watts{bayNumber="1",chassisModel="generic",chassisSerialNumber="DUMMY-SerialNumber-2",firmwareVersion="6.52",manufacturer="ARTE",model="LENOVO-SP57B07048",name="PSU2",powerSupplyType="AC",serialNumber="DUMMY-SerialNumber-5"} 179
-# HELP redfish_power_supply_output The average power output of Power Supply in watts
-# TYPE redfish_power_supply_output gauge
-redfish_power_supply_output{bayNumber="0",chassisModel="generic",chassisSerialNumber="DUMMY-SerialNumber-2",firmwareVersion="6.52",manufacturer="ARTE",model="LENOVO-SP57B07048",name="PSU1",powerSupplyType="AC",serialNumber="DUMMY-SerialNumber-4"} 171
-redfish_power_supply_output{bayNumber="1",chassisModel="generic",chassisSerialNumber="DUMMY-SerialNumber-2",firmwareVersion="6.52",manufacturer="ARTE",model="LENOVO-SP57B07048",name="PSU2",powerSupplyType="AC",serialNumber="DUMMY-SerialNumber-5"} 153
 # HELP redfish_power_supply_status Current power supply status 1 = OK, 0 = BAD
 # TYPE redfish_power_supply_status gauge
 redfish_power_supply_status{bayNumber="0",chassisModel="generic",chassisSerialNumber="DUMMY-SerialNumber-2",firmwareVersion="6.52",manufacturer="ARTE",model="LENOVO-SP57B07048",name="PSU1",powerSupplyType="AC",serialNumber="DUMMY-SerialNumber-4"} 1
