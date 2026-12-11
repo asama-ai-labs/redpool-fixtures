@@ -38,6 +38,9 @@ redfish_memory_dimm_status{capacityMiB="65536",chassisModel="generic",chassisSer
 # HELP redfish_memory_status Current memory status 1 = OK, 0 = BAD
 # TYPE redfish_memory_status gauge
 redfish_memory_status{chassisModel="generic",chassisSerialNumber="DUMMY-SerialNumber-1",totalSystemMemoryGiB="1024"} 1
+# HELP redfish_power_supply_output The average power output of Power Supply in watts
+# TYPE redfish_power_supply_output gauge
+redfish_power_supply_output{bayNumber="1",chassisModel="generic",chassisSerialNumber="DUMMY-SerialNumber-1",firmwareVersion="2.04",manufacturer="Delta Electronics, Inc.",model="P38995-B21",name="PSU Bay 1",powerSupplyType="AC",serialNumber="DUMMY-SerialNumber-3"} 0
 # HELP redfish_power_supply_status Current power supply status 1 = OK, 0 = BAD
 # TYPE redfish_power_supply_status gauge
 redfish_power_supply_status{bayNumber="1",chassisModel="generic",chassisSerialNumber="DUMMY-SerialNumber-1",firmwareVersion="2.04",manufacturer="Delta Electronics, Inc.",model="P38995-B21",name="PSU Bay 1",powerSupplyType="AC",serialNumber="DUMMY-SerialNumber-3"} 1
