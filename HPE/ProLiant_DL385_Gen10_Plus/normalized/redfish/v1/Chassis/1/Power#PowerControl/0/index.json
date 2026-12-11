@@ -26,7 +26,7 @@
     {
       "@odata.id": "/redfish/v1/Chassis/1/Power#PowerSupplies/0",
       "FirmwareVersion": "2.04",
-      "LastPowerOutputWatts": null,
+      "LastPowerOutputWatts": 0,
       "LineInputVoltage": 0,
       "LineInputVoltageType": "ACHighLine",
       "Manufacturer": "Delta Electronics, Inc.",
@@ -63,7 +63,7 @@
     {
       "@odata.id": "/redfish/v1/Chassis/1/Power#PowerSupplies/1",
       "FirmwareVersion": "2.04",
-      "LastPowerOutputWatts": null,
+      "LastPowerOutputWatts": 0,
       "LineInputVoltage": 0,
       "LineInputVoltageType": "Unknown",
       "Manufacturer": "Delta Electronics, Inc.",
