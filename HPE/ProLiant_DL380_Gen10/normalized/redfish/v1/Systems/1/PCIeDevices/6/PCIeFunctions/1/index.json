@@ -1,0 +1,22 @@
+{
+  "@odata.context": "/redfish/v1/$metadata#PCIeFunction.PCIeFunction",
+  "@odata.id": "/redfish/v1/Systems/1/PCIeDevices/6/PCIeFunctions/1",
+  "@odata.type": "#PCIeFunction.v1_5_0.PCIeFunction",
+  "Id": "1",
+  "Name": "HPE Eth 10/25Gb 2p DUMMY-ID-27 Adptr - NIC",
+  "Description": "",
+  "FunctionId": 1,
+  "ClassCode": "0x020000",
+  "DeviceId": "0x1015",
+  "VendorId": "0x15B3",
+  "SubsystemId": "0x00D3",
+  "SubsystemVendorId": "0x1590",
+  "Status": {},
+  "Links": {
+    "PCIeDevice": {
+      "@odata.id": "/redfish/v1/Systems/1/PCIeDevices/6"
+    }
+  },
+  "Oem": {},
+  "DeviceClass": "NetworkController"
+}

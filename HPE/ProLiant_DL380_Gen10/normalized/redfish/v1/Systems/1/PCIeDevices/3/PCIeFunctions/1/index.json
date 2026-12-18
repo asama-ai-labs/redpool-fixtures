@@ -1,0 +1,22 @@
+{
+  "@odata.context": "/redfish/v1/$metadata#PCIeFunction.PCIeFunction",
+  "@odata.id": "/redfish/v1/Systems/1/PCIeDevices/3/PCIeFunctions/1",
+  "@odata.type": "#PCIeFunction.v1_5_0.PCIeFunction",
+  "Id": "1",
+  "Name": "HPE Ethernet 1Gb 4-port 331i Adapter - NIC",
+  "Description": "",
+  "FunctionId": 2,
+  "ClassCode": "0x020000",
+  "DeviceId": "0x1657",
+  "VendorId": "0x14E4",
+  "SubsystemId": "0x22BE",
+  "SubsystemVendorId": "0x103C",
+  "Status": {},
+  "Links": {
+    "PCIeDevice": {
+      "@odata.id": "/redfish/v1/Systems/1/PCIeDevices/3"
+    }
+  },
+  "Oem": {},
+  "DeviceClass": "NetworkController"
+}
